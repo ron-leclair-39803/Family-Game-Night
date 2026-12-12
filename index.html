@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family Game Night</title>
+<meta name="claude:search" content="A game-night launcher page for the TV: big marquee-lit tiles for seven family party games, each opening the game's own page. Arrow keys and Enter move between tiles from a laptop or remote, and a spin button picks a game at random. Looks like a game-show stage with bulb lights on a deep night-blue backdrop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1626;--bg2:#172440;--ink:#f3f7ff;--dim:#a9b8d6;--gold:#3ee8ff;--hot:#ff4fa3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;text-align:center;padding:40px 16px 28px;background:radial-gradient(ellipse at 20% 0,#ff4fa333 0,transparent 45%),radial-gradient(ellipse at 80% 10%,#3ee8ff33 0,transparent 50%),var(--bg)}
+.bulbs{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;max-width:900px;margin:0 auto 18px}
+.bulbs i{width:14px;height:14px;border-radius:4px;background:#ff4fa3;transform:rotate(15deg);animation:bob 3s ease-in-out infinite}
+.bulbs i:nth-child(3n+1){border-radius:50%;background:#3ee8ff;animation-delay:.6s}
+.bulbs i:nth-child(3n+2){background:#ffd23f;clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:0;animation-delay:1.2s}
+.bulbs i:nth-child(4n){background:#7cf29a}
+@keyframes bob{50%{translate:0 -6px}}
+h1{font:700 clamp(40px,7.5vw,92px)/1.02 Fredoka,Outfit,sans-serif;margin:0;color:#fff;letter-spacing:-.01em;text-shadow:0 0 18px #3ee8ffaa,0 0 48px #ff4fa366}
+.trow{display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,40px);max-width:1300px;margin:0 auto}
+.trow h1{flex:0 1 auto}
+.fam{flex:0 0 auto;width:clamp(120px,19vw,260px);height:auto;filter:drop-shadow(0 0 18px #3ee8ff33)}
+.fam:last-child{animation:bob 3.4s ease-in-out infinite}
+@media(max-width:620px){.fam{display:none}}
+header p{margin:12px auto 0;color:var(--dim);max-width:60ch;font-size:clamp(16px,1.8vw,20px)}
+#spin{margin-top:22px;font:700 20px Fredoka,sans-serif;color:#0e1626;background:var(--gold);border:0;border-radius:14px;padding:14px 30px;min-height:52px;cursor:pointer;box-shadow:0 0 0 3px #0e1626,0 0 0 6px var(--hot),0 0 30px #3ee8ff88}
+#spin:active{transform:scale(.97)}
+#spin:focus-visible{outline:4px solid #fff;outline-offset:4px}
+</style>
+<header>
+  <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="trow">
+    <svg class="fam" viewBox="0 0 240 210" aria-hidden="true"><rect x="14" y="112" width="212" height="56" rx="20" fill="#22325a"/><path d="M46 117L26 78" stroke="#ff4fa3" stroke-width="11" stroke-linecap="round"/><circle cx="26" cy="78" r="6" fill="#f1c39b"/><path d="M82 117L102 78" stroke="#ff4fa3" stroke-width="11" stroke-linecap="round"/><circle cx="102" cy="78" r="6" fill="#f1c39b"/><rect x="42" y="103" width="45" height="62" rx="19" fill="#ff4fa3"/><circle cx="64" cy="87" r="19" fill="#f1c39b"/><path d="M45 87a19 19 0 0 1 37 0c-9-10-28-10-37 0z" fill="#3b2416"/><path d="M57 94q7 6 13 0" stroke="#0e1626" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="19" y="58" width="14" height="22" rx="3" fill="#0e1626" stroke="#3ee8ff" stroke-width="2.5"/><path d="M161 120L143 84" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/><circle cx="143" cy="84" r="5" fill="#c98d63"/><path d="M195 120L213 84" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/><circle cx="213" cy="84" r="5" fill="#c98d63"/><rect x="157" y="107" width="42" height="58" rx="18" fill="#ffd23f"/><circle cx="178" cy="92" r="17" fill="#c98d63"/><path d="M159 113V92a19 19 0 0 1 38 0V113h-9V92c-7-9-14-9-21 0V113z" fill="#1b1210"/><path d="M172 98q6 5 12 0" stroke="#0e1626" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M109 134L94 106" stroke="#3ee8ff" stroke-width="8" stroke-linecap="round"/><circle cx="94" cy="106" r="4" fill="#8d5a3b"/><path d="M135 134L150 106" stroke="#3ee8ff" stroke-width="8" stroke-linecap="round"/><circle cx="150" cy="106" r="4" fill="#8d5a3b"/><rect x="105" y="124" width="33" height="46" rx="14" fill="#3ee8ff"/><circle cx="122" cy="112" r="14" fill="#8d5a3b"/><circle cx="108" cy="103" r="7" fill="#1b1210"/><circle cx="136" cy="103" r="7" fill="#1b1210"/><path d="M108 112a14 14 0 0 1 28 0z" fill="#1b1210"/><path d="M117 117q5 4 10 0" stroke="#0e1626" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="87" y="86" width="14" height="22" rx="3" fill="#0e1626" stroke="#3ee8ff" stroke-width="2.5"/><rect x="8" y="150" width="224" height="40" rx="16" fill="#2e4378"/><rect x="22" y="188" width="10" height="14" rx="3" fill="#2e4378"/><rect x="208" y="188" width="10" height="14" rx="3" fill="#2e4378"/><path d="M22 31Q22 40 31 40Q22 40 22 49Q22 40 13 40Q22 40 22 31z" fill="#3ee8ff"/><path d="M222 23Q222 30 229 30Q222 30 222 37Q222 30 215 30Q222 30 222 23z" fill="#ff4fa3"/><path d="M120 16Q120 22 126 22Q120 22 120 28Q120 22 114 22Q120 22 120 16z" fill="#ffd23f"/></svg>
+    <h1>Family Game Night</h1>
+    <svg class="fam" viewBox="0 0 240 210" aria-hidden="true"><ellipse cx="120" cy="196" rx="110" ry="10" fill="#172440"/><path d="M38 137L17 102" stroke="#7cf29a" stroke-width="12" stroke-linecap="round"/><circle cx="17" cy="102" r="7" fill="#e0ac85"/><path d="M78 137L110 85" stroke="#7cf29a" stroke-width="12" stroke-linecap="round"/><circle cx="110" cy="85" r="7" fill="#e0ac85"/><rect x="33" y="122" width="50" height="70" rx="21" fill="#7cf29a"/><circle cx="58" cy="104" r="21" fill="#e0ac85"/><circle cx="58" cy="82" r="9" fill="#5a3420"/><path d="M37 104a21 21 0 0 1 42 0c-10-8-32-8-42 0z" fill="#5a3420"/><path d="M51 112q7 6 15 0" stroke="#0e1626" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M129 136L97 82" stroke="#ff4fa3" stroke-width="12" stroke-linecap="round"/><circle cx="97" cy="82" r="7" fill="#6b4128"/><path d="M171 136L193 100" stroke="#ff4fa3" stroke-width="12" stroke-linecap="round"/><circle cx="193" cy="100" r="7" fill="#6b4128"/><rect x="124" y="120" width="52" height="72" rx="22" fill="#ff4fa3"/><circle cx="150" cy="102" r="22" fill="#6b4128"/><path d="M128 102a22 22 0 0 1 43 0c-11-12-32-12-43 0z" fill="#120c0a"/><path d="M142 109q8 6 15 0" stroke="#0e1626" stroke-width="2" fill="none" stroke-linecap="round"/><g transform="rotate(-14 205 165)"><rect x="180" y="140" width="50" height="50" rx="10" fill="#fff"/><circle cx="192" cy="152" r="6" fill="#0e1626"/><circle cx="218" cy="152" r="6" fill="#0e1626"/><circle cx="205" cy="165" r="6" fill="#0e1626"/><circle cx="192" cy="178" r="6" fill="#0e1626"/><circle cx="218" cy="178" r="6" fill="#0e1626"/></g><path d="M104 42Q104 52 114 52Q104 52 104 62Q104 52 94 52Q104 52 104 42z" fill="#ffd23f"/><path d="M20 53Q20 60 27 60Q20 60 20 67Q20 60 13 60Q20 60 20 53z" fill="#3ee8ff"/><path d="M228 62Q228 70 236 70Q228 70 228 78Q228 70 220 70Q228 70 228 62z" fill="#ff4fa3"/></svg>
+  </div>
+  <p>Pick a game, put it on the TV, and everyone joins from their phone.</p>
+  <button id="spin" type="button">Spin for a game</button>
+</header>
+
+<style>
+main{max-width:1400px;margin:0 auto;padding:28px 20px 40px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}
+.g{position:relative;display:flex;flex-direction:column;text-decoration:none;border-radius:18px;padding:24px 22px 22px;background:linear-gradient(160deg,var(--c) 0,var(--c2) 100%);color:#fff;min-height:230px;box-shadow:0 10px 0 rgba(0,0,0,.35);transition:transform .15s,box-shadow .15s;outline:none}
+.g:hover,.g:focus-visible,.g.pick{transform:translateY(-6px) scale(1.02);box-shadow:0 0 0 5px var(--gold),0 16px 0 rgba(0,0,0,.35),0 0 50px var(--c)}
+.g svg{width:76px;height:76px;flex:none;filter:drop-shadow(0 3px 0 rgba(0,0,0,.3))}
+.g h2{font:700 clamp(26px,2.6vw,34px)/1.05 Fredoka,sans-serif;margin:16px 0 8px}
+.g p{margin:0;font-size:16px;color:#ffffffe0;flex:1}
+.g .tag{margin-top:14px;align-self:flex-start;font-weight:600;font-size:14px;background:rgba(0,0,0,.28);padding:6px 12px;border-radius:999px}
+.g .go{position:absolute;top:22px;right:22px;font:800 15px Outfit,sans-serif;background:#fff;color:#1a0a2e;border-radius:999px;padding:8px 16px;opacity:0;transition:opacity .15s}
+.g.pick.won{animation:won .7s ease-in-out 3}
+@keyframes won{50%{transform:translateY(-10px) scale(1.06)}}
+.g:hover .go,.g:focus-visible .go,.g.pick .go{opacity:1}
+footer{text-align:center;color:var(--dim);font-size:14px;padding:10px 16px 34px}
+kbd{font:600 13px Outfit,sans-serif;border:1px solid #5a52a0;border-radius:6px;padding:1px 7px;background:var(--bg2)}
+</style>
+<main>
+  <div id="grid" role="list"></div>
+</main>
+<footer>On the TV: use <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> to choose and <kbd>Enter</kbd> to start, or press <kbd>S</kbd> to spin.</footer>
+
+<script>
+{
+const BASE='https://ron-leclair-39803.github.io/';
+const ico={
+pyramid:'<polygon points="40,6 74,70 6,70" fill="#ffd23f"/><path d="M23 38h34M14 54h52" stroke="#7a2a00" stroke-width="5"/>',
+trivia:'<circle cx="40" cy="40" r="34" fill="#fff"/><path d="M28 30a12 12 0 1 1 18 10c-4 2-6 5-6 9" fill="none" stroke="#1565c0" stroke-width="8" stroke-linecap="round"/><circle cx="40" cy="62" r="5" fill="#1565c0"/>',
+cipher:'<rect x="14" y="34" width="52" height="40" rx="8" fill="#ffd23f"/><path d="M24 34V24a16 16 0 0 1 32 0v10" fill="none" stroke="#fff" stroke-width="8"/><text x="40" y="62" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="18" fill="#3d1a6e">314</text>',
+wheel:'<circle cx="40" cy="40" r="34" fill="#ffd23f"/>'+[...Array(8)].map((_,i)=>{const a=i*Math.PI/4,b=a+Math.PI/4;return `<path d="M40 40L${40+34*Math.cos(a)} ${40+34*Math.sin(a)}A34 34 0 0 1 ${40+34*Math.cos(b)} ${40+34*Math.sin(b)}Z" fill="${['#e53935','#1e88e5','#43a047','#fb8c00'][i%4]}"/>`}).join('')+'<circle cx="40" cy="40" r="7" fill="#fff"/><polygon points="40,0 34,10 46,10" fill="#fff"/>',
+price:'<path d="M10 40L34 10h34v34L40 72Z" fill="#fff"/><circle cx="56" cy="22" r="6" fill="#00897b"/><text x="40" y="52" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="24" fill="#00897b">$</text>',
+feud:'<rect x="6" y="12" width="68" height="56" rx="6" fill="#0d2b8a" stroke="#ffd23f" stroke-width="4"/><g fill="#ffd23f">'+[0,1,2,3].map(i=>`<rect x="14" y="${20+i*11}" width="38" height="7" rx="2"/><rect x="56" y="${20+i*11}" width="10" height="7" rx="2"/>`).join('')+'</g>',
+spies:'<circle cx="33" cy="33" r="22" fill="none" stroke="#fff" stroke-width="8"/><path d="M50 50l20 20" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M22 33h22" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/>'
+};
+const games=[
+ {n:'Pyramid Party',r:'Pyramid-Party',i:'pyramid',c:'#f57c00',c2:'#b3261e',d:'Give clues, race the clock, climb the pyramid. Clue-givers see words on their phones.',t:'2+ teams'},
+ {n:'Trivia',r:'Trivia',i:'trivia',c:'#1e88e5',c2:'#283593',d:'Questions on the TV, answers on your phone. Points for being right, bonus for being fast.',t:'Solo or teams'},
+ {n:'Cipher Clash',r:'cipher-clash',i:'cipher',c:'#7b3fd1',c2:'#3d1a6e',d:'Send your team secret codes without the other team cracking them.',t:'Team vs team'},
+ {n:'Family Wheel',r:'family-wheel',i:'wheel',c:'#e53935',c2:'#880e4f',d:'Spin the wheel, call a letter, solve the puzzle before anyone else.',t:'Players or teams'},
+ {n:'Right on the Money',r:'Right-on-the-money',i:'price',c:'#00a389',c2:'#00574b',d:'Guess the price without going over across a lineup of pricing games.',t:'Up to 4 players'},
+ {n:'Family Feud',r:'Family-Feud',i:'feud',c:'#1565c0',c2:'#0d1b5e',d:'Name the top survey answers before your family runs out of strikes.',t:'Two families'},
+ {n:'Word Spies',r:'Word-Spies',i:'spies',c:'#2e7d32',c2:'#0f3d1a',d:'One-word clues, a board full of codenames, and one word you must avoid.',t:'Two teams'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const grid=document.getElementById('grid');
+grid.innerHTML=games.map(g=>`<a class="g" role="listitem" href="${BASE}${esc(g.r)}/" style="--c:${g.c};--c2:${g.c2}"><svg viewBox="0 0 80 80" aria-hidden="true">${ico[g.i]}</svg><h2>${esc(g.n)}</h2><p>${esc(g.d)}</p><span class="tag">${esc(g.t)}</span><span class="go">Play ▶</span></a>`).join('');
+const tiles=[...grid.querySelectorAll('.g')];
+tiles[0].focus({preventScroll:true});
+const cols=()=>{const t=tiles[0].offsetTop;return tiles.filter(x=>x.offsetTop===t).length||1};
+document.addEventListener('keydown',e=>{
+  if(e.key==='s'||e.key==='S'){spin();return}
+  let i=tiles.indexOf(document.activeElement);
+  const m={ArrowRight:1,ArrowLeft:-1,ArrowDown:cols(),ArrowUp:-cols()}[e.key];
+  if(m===undefined)return;
+  e.preventDefault();
+  tiles.forEach(t=>t.classList.remove('pick'));
+  if(i<0)i=0;else i=Math.max(0,Math.min(tiles.length-1,i+m));
+  tiles[i].focus();
+});
+let spinning=false;
+function spin(){
+  if(spinning)return;spinning=true;
+  const target=Math.floor(Math.random()*tiles.length),steps=tiles.length*2+target;
+  let k=0,delay=60;
+  const tick=()=>{
+    tiles.forEach(t=>t.classList.remove('pick','won'));
+    tiles[k%tiles.length].classList.add('pick');
+    if(k++<steps){delay*=1.07;setTimeout(tick,delay)}
+    else{const t=tiles[target];t.classList.add('won');t.focus({preventScroll:true});t.scrollIntoView({block:'nearest',behavior:'smooth'});spinning=false}
+  };
+  tick();
+}
+document.getElementById('spin').addEventListener('click',spin);
+}
+</script>
+</body>
+</html>
